@@ -36,7 +36,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: false
           egress-policy: audit
@@ -88,7 +88,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: true
           egress-policy: block
@@ -126,7 +126,7 @@ jobs:
       security-events: write
 
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: true
           egress-policy: block
@@ -171,7 +171,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: true
           egress-policy: block
@@ -210,7 +210,7 @@ jobs:
       security-events: write
 
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: true
           egress-policy: block
@@ -251,7 +251,7 @@ jobs:
       pull-requests: write
       contents: write
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: true
           egress-policy: block
@@ -291,7 +291,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
         with:
           disable-sudo: true
           egress-policy: block

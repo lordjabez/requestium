@@ -31,7 +31,7 @@ jobs:
         steps:
             # DO NOT run actions/checkout here, for security reasons
             # For details, refer to https://securitylab.github.com/research/github-actions-preventing-pwn-requests/
-            - uses: step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2
+            - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c
               with:
                 disable-sudo: false
                 egress-policy: audit
