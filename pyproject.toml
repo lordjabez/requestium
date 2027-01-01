@@ -55,7 +55,7 @@ dev = [
     "pytest>=9.0,<9.3",
     "ruff==0.16.10",
     "ssort==0.17.0",
-    "types-requests==2.33.0.20261006",
+    "types-requests==2.33.0.20261030",
 ]
 
 [tool.setuptools.packages.find]
