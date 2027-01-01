@@ -51,7 +51,7 @@ dev = [
     "pre-commit>=4.5,<4.8",
     "pytest-cov>=7.0,<7.2",
     "pytest-rerunfailures>=16.1,<16.8",
-    "pytest-xdist~=3.8.0",
+    "pytest-xdist>=3.8,<3.10",
     "pytest>=9.0,<9.3",
     "ruff==0.16.10",
     "ssort==0.17.0",
