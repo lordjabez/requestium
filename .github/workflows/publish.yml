@@ -90,6 +90,6 @@ jobs:
           path: dist/
 
       - name: Generate PEP 740 attestations
-        uses: astral-sh/attest-action@39b6ce43875c196a579e31635b11aa2a2036384a
+        uses: astral-sh/attest-action@feb3cb0c981e24ce823147a4d0027be06c8276d5
 
       - run: uv publish --trusted-publishing always
