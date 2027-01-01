@@ -47,7 +47,7 @@ issues = "https://github.com/lordjabez/requestium/issues"
 [dependency-groups]
 dev = [
     "bandit[sarif]==1.9.4",
-    "mypy==2.4.0",
+    "mypy==2.5.0",
     "pre-commit>=4.5,<4.8",
     "pytest-cov>=7.0,<7.2",
     "pytest-rerunfailures>=16.1,<16.8",
